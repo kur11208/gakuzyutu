@@ -1,0 +1,3 @@
+# Experiment: no third-party packages required.
+# PDF generation only:
+reportlab>=4.5.1

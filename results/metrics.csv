@@ -1,0 +1,4 @@
+﻿method,n,overall_accuracy_pct,answerable_accuracy_pct,unanswerable_abstention_pct,unsupported_claim_pct,abstention_pct
+Standard BM25-RAG,36,66.7,100.0,0.0,33.3,0.0
+RAG + self-verification,36,88.9,100.0,66.7,11.1,22.2
+Evidence-Verified RAG,36,100.0,100.0,100.0,0.0,33.3

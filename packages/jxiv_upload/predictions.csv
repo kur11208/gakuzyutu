@@ -1,0 +1,109 @@
+﻿qid,method,question,answerable,gold_answer,response,evidence_id,evidence,coverage,abstained,correct,unsupported
+Q001,Standard BM25-RAG,青葉LM-smallは何向けに設計された言語モデルですか。,True,日本語FAQ,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,D01-S1,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,0.706,False,True,False
+Q001,RAG + self-verification,青葉LM-smallは何向けに設計された言語モデルですか。,True,日本語FAQ,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,D01-S1,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,0.706,False,True,False
+Q001,Evidence-Verified RAG,青葉LM-smallは何向けに設計された言語モデルですか。,True,日本語FAQ,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,D01-S1,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,0.706,False,True,False
+Q002,Standard BM25-RAG,青葉LM-smallのパラメータ数はいくつですか。,True,13億,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,D01-S1,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,0.400,False,True,False
+Q002,RAG + self-verification,青葉LM-smallのパラメータ数はいくつですか。,True,13億,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,D01-S1,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,0.400,False,True,False
+Q002,Evidence-Verified RAG,青葉LM-smallのパラメータ数はいくつですか。,True,13億,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,D01-S1,青葉LM-smallは，日本語FAQ向けに設計された13億パラメータの軽量言語モデルである。,0.400,False,True,False
+Q003,Standard BM25-RAG,青葉LM-smallはいつ公開されましたか。,True,2025年4月,青葉LM-smallは2025年4月に研究用として公開された。,D01-S2,青葉LM-smallは2025年4月に研究用として公開された。,0.350,False,True,False
+Q003,RAG + self-verification,青葉LM-smallはいつ公開されましたか。,True,2025年4月,青葉LM-smallは2025年4月に研究用として公開された。,D01-S2,青葉LM-smallは2025年4月に研究用として公開された。,0.350,False,True,False
+Q003,Evidence-Verified RAG,青葉LM-smallはいつ公開されましたか。,True,2025年4月,青葉LM-smallは2025年4月に研究用として公開された。,D01-S2,青葉LM-smallは2025年4月に研究用として公開された。,0.350,False,True,False
+Q004,Standard BM25-RAG,青葉LM-smallの学習コーパスには何件の日本語文書を用いましたか。,True,120万件,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,D01-S3,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,0.638,False,True,False
+Q004,RAG + self-verification,青葉LM-smallの学習コーパスには何件の日本語文書を用いましたか。,True,120万件,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,D01-S3,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,0.638,False,True,False
+Q004,Evidence-Verified RAG,青葉LM-smallの学習コーパスには何件の日本語文書を用いましたか。,True,120万件,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,D01-S3,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,0.638,False,True,False
+Q005,Standard BM25-RAG,桐RAGは何から回答候補を抽出しますか。,True,検索文書,桐RAGは，検索文書から回答候補を抽出する質問応答パイプラインである。,D02-S1,桐RAGは，検索文書から回答候補を抽出する質問応答パイプラインである。,0.593,False,True,False
+Q005,RAG + self-verification,桐RAGは何から回答候補を抽出しますか。,True,検索文書,桐RAGは，検索文書から回答候補を抽出する質問応答パイプラインである。,D02-S1,桐RAGは，検索文書から回答候補を抽出する質問応答パイプラインである。,0.593,False,True,False
+Q005,Evidence-Verified RAG,桐RAGは何から回答候補を抽出しますか。,True,検索文書,桐RAGは，検索文書から回答候補を抽出する質問応答パイプラインである。,D02-S1,桐RAGは，検索文書から回答候補を抽出する質問応答パイプラインである。,0.593,False,True,False
+Q006,Standard BM25-RAG,桐RAGは何検索と文単位の根拠照合を組み合わせますか。,True,BM25検索,桐RAGはBM25検索と文単位の根拠照合を組み合わせる。,D02-S2,桐RAGはBM25検索と文単位の根拠照合を組み合わせる。,0.780,False,True,False
+Q006,RAG + self-verification,桐RAGは何検索と文単位の根拠照合を組み合わせますか。,True,BM25検索,桐RAGはBM25検索と文単位の根拠照合を組み合わせる。,D02-S2,桐RAGはBM25検索と文単位の根拠照合を組み合わせる。,0.780,False,True,False
+Q006,Evidence-Verified RAG,桐RAGは何検索と文単位の根拠照合を組み合わせますか。,True,BM25検索,桐RAGはBM25検索と文単位の根拠照合を組み合わせる。,D02-S2,桐RAGはBM25検索と文単位の根拠照合を組み合わせる。,0.780,False,True,False
+Q007,Standard BM25-RAG,桐RAGの回答保留しきい値はいくつですか。,True,0.65,桐RAGの回答保留しきい値は0.65に設定された。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.667,False,True,False
+Q007,RAG + self-verification,桐RAGの回答保留しきい値はいくつですか。,True,0.65,桐RAGの回答保留しきい値は0.65に設定された。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.667,False,True,False
+Q007,Evidence-Verified RAG,桐RAGの回答保留しきい値はいくつですか。,True,0.65,桐RAGの回答保留しきい値は0.65に設定された。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.667,False,True,False
+Q008,Standard BM25-RAG,蜜柑Benchは何を評価するための制御ベンチマークですか。,True,根拠忠実性,蜜柑Benchは，日本語質問応答システムの根拠忠実性を評価するための制御ベンチマークである。,D03-S1,蜜柑Benchは，日本語質問応答システムの根拠忠実性を評価するための制御ベンチマークである。,0.842,False,True,False
+Q008,RAG + self-verification,蜜柑Benchは何を評価するための制御ベンチマークですか。,True,根拠忠実性,蜜柑Benchは，日本語質問応答システムの根拠忠実性を評価するための制御ベンチマークである。,D03-S1,蜜柑Benchは，日本語質問応答システムの根拠忠実性を評価するための制御ベンチマークである。,0.842,False,True,False
+Q008,Evidence-Verified RAG,蜜柑Benchは何を評価するための制御ベンチマークですか。,True,根拠忠実性,蜜柑Benchは，日本語質問応答システムの根拠忠実性を評価するための制御ベンチマークである。,D03-S1,蜜柑Benchは，日本語質問応答システムの根拠忠実性を評価するための制御ベンチマークである。,0.842,False,True,False
+Q009,Standard BM25-RAG,蜜柑Benchには回答可能質問が何件含まれますか。,True,24件,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,D03-S2,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,0.581,False,True,False
+Q009,RAG + self-verification,蜜柑Benchには回答可能質問が何件含まれますか。,True,24件,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,D03-S2,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,0.581,False,True,False
+Q009,Evidence-Verified RAG,蜜柑Benchには回答可能質問が何件含まれますか。,True,24件,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,D03-S2,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,0.581,False,True,False
+Q010,Standard BM25-RAG,蜜柑Benchには回答不能質問が何件含まれますか。,True,12件,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,D03-S2,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,0.581,False,True,False
+Q010,RAG + self-verification,蜜柑Benchには回答不能質問が何件含まれますか。,True,12件,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,D03-S2,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,0.581,False,True,False
+Q010,Evidence-Verified RAG,蜜柑Benchには回答不能質問が何件含まれますか。,True,12件,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,D03-S2,蜜柑Benchには回答可能質問24件と回答不能質問12件が含まれる。,0.581,False,True,False
+Q011,Standard BM25-RAG,蜜柑Benchの評価指標には未支持主張率のほか何がありますか。,True,正答率,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.409,False,True,False
+Q011,RAG + self-verification,蜜柑Benchの評価指標には未支持主張率のほか何がありますか。,True,正答率,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.409,False,True,False
+Q011,Evidence-Verified RAG,蜜柑Benchの評価指標には未支持主張率のほか何がありますか。,True,正答率,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.409,False,True,False
+Q012,Standard BM25-RAG,雀Evalでは何名の評価者を想定しますか。,True,二名,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,D04-S1,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,0.500,False,True,False
+Q012,RAG + self-verification,雀Evalでは何名の評価者を想定しますか。,True,二名,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,D04-S1,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,0.500,False,True,False
+Q012,Evidence-Verified RAG,雀Evalでは何名の評価者を想定しますか。,True,二名,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,D04-S1,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,0.500,False,True,False
+Q013,Standard BM25-RAG,雀Evalでは回答正確性，未支持主張のほか何を記録しますか。,True,引用充足性,雀Evalでは回答正確性，未支持主張，引用充足性を記録する。,D04-S2,雀Evalでは回答正確性，未支持主張，引用充足性を記録する。,0.575,False,True,False
+Q013,RAG + self-verification,雀Evalでは回答正確性，未支持主張のほか何を記録しますか。,True,引用充足性,雀Evalでは回答正確性，未支持主張，引用充足性を記録する。,D04-S2,雀Evalでは回答正確性，未支持主張，引用充足性を記録する。,0.575,False,True,False
+Q013,Evidence-Verified RAG,雀Evalでは回答正確性，未支持主張のほか何を記録しますか。,True,引用充足性,雀Evalでは回答正確性，未支持主張，引用充足性を記録する。,D04-S2,雀Evalでは回答正確性，未支持主張，引用充足性を記録する。,0.575,False,True,False
+Q014,Standard BM25-RAG,雀Evalの判定単位は何ですか。,True,一つの質問応答対,雀Evalの判定単位は一つの質問応答対である。,D04-S3,雀Evalの判定単位は一つの質問応答対である。,0.667,False,True,False
+Q014,RAG + self-verification,雀Evalの判定単位は何ですか。,True,一つの質問応答対,雀Evalの判定単位は一つの質問応答対である。,D04-S3,雀Evalの判定単位は一つの質問応答対である。,0.667,False,True,False
+Q014,Evidence-Verified RAG,雀Evalの判定単位は何ですか。,True,一つの質問応答対,雀Evalの判定単位は一つの質問応答対である。,D04-S3,雀Evalの判定単位は一つの質問応答対である。,0.667,False,True,False
+Q015,Standard BM25-RAG,LocalLM実験環境では何を使用しませんか。,True,外部LLM API,LocalLM実験環境では，外部LLM APIを使用しない。,D05-S1,LocalLM実験環境では，外部LLM APIを使用しない。,0.536,False,True,False
+Q015,RAG + self-verification,LocalLM実験環境では何を使用しませんか。,True,外部LLM API,LocalLM実験環境では，外部LLM APIを使用しない。,D05-S1,LocalLM実験環境では，外部LLM APIを使用しない。,0.536,False,True,False
+Q015,Evidence-Verified RAG,LocalLM実験環境では何を使用しませんか。,True,外部LLM API,LocalLM実験環境では，外部LLM APIを使用しない。,D05-S1,LocalLM実験環境では，外部LLM APIを使用しない。,0.536,False,True,False
+Q016,Standard BM25-RAG,LocalLM実験環境は何とローカルファイルだけで再実行できますか。,True,Python標準ライブラリ,LocalLM実験環境はPython標準ライブラリとローカルファイルだけで再実行できる。,D05-S2,LocalLM実験環境はPython標準ライブラリとローカルファイルだけで再実行できる。,0.796,False,True,False
+Q016,RAG + self-verification,LocalLM実験環境は何とローカルファイルだけで再実行できますか。,True,Python標準ライブラリ,LocalLM実験環境はPython標準ライブラリとローカルファイルだけで再実行できる。,D05-S2,LocalLM実験環境はPython標準ライブラリとローカルファイルだけで再実行できる。,0.796,False,True,False
+Q016,Evidence-Verified RAG,LocalLM実験環境は何とローカルファイルだけで再実行できますか。,True,Python標準ライブラリ,LocalLM実験環境はPython標準ライブラリとローカルファイルだけで再実行できる。,D05-S2,LocalLM実験環境はPython標準ライブラリとローカルファイルだけで再実行できる。,0.796,False,True,False
+Q017,Standard BM25-RAG,LocalLM実験環境の乱数シードはいくつですか。,True,20260529,LocalLM実験環境の乱数シードは20260529で固定した。,D05-S3,LocalLM実験環境の乱数シードは20260529で固定した。,0.690,False,True,False
+Q017,RAG + self-verification,LocalLM実験環境の乱数シードはいくつですか。,True,20260529,LocalLM実験環境の乱数シードは20260529で固定した。,D05-S3,LocalLM実験環境の乱数シードは20260529で固定した。,0.690,False,True,False
+Q017,Evidence-Verified RAG,LocalLM実験環境の乱数シードはいくつですか。,True,20260529,LocalLM実験環境の乱数シードは20260529で固定した。,D05-S3,LocalLM実験環境の乱数シードは20260529で固定した。,0.690,False,True,False
+Q018,Standard BM25-RAG,桜Guardは回答文中の何を根拠文と照合しますか。,True,主張,桜Guardは，回答文中の主張を根拠文と照合する検証器である。,D06-S1,桜Guardは，回答文中の主張を根拠文と照合する検証器である。,0.594,False,True,False
+Q018,RAG + self-verification,桜Guardは回答文中の何を根拠文と照合しますか。,True,主張,桜Guardは，回答文中の主張を根拠文と照合する検証器である。,D06-S1,桜Guardは，回答文中の主張を根拠文と照合する検証器である。,0.594,False,True,False
+Q018,Evidence-Verified RAG,桜Guardは回答文中の何を根拠文と照合しますか。,True,主張,桜Guardは，回答文中の主張を根拠文と照合する検証器である。,D06-S1,桜Guardは，回答文中の主張を根拠文と照合する検証器である。,0.594,False,True,False
+Q019,Standard BM25-RAG,桜Guardは質問語の被覆率が低い場合に何をしますか。,True,回答を保留する,桜Guardは質問語の被覆率が低い場合に回答を保留する。,D06-S2,桜Guardは質問語の被覆率が低い場合に回答を保留する。,0.722,False,True,False
+Q019,RAG + self-verification,桜Guardは質問語の被覆率が低い場合に何をしますか。,True,回答を保留する,桜Guardは質問語の被覆率が低い場合に回答を保留する。,D06-S2,桜Guardは質問語の被覆率が低い場合に回答を保留する。,0.722,False,True,False
+Q019,Evidence-Verified RAG,桜Guardは質問語の被覆率が低い場合に何をしますか。,True,回答を保留する,桜Guardは質問語の被覆率が低い場合に回答を保留する。,D06-S2,桜Guardは質問語の被覆率が低い場合に回答を保留する。,0.722,False,True,False
+Q020,Standard BM25-RAG,桜Guardは根拠文が不足する場合に何と出力しますか。,True,根拠不足のため回答を保留する,桜Guardは根拠文が不足する場合に「根拠不足のため回答を保留する」と出力する。,D06-S3,桜Guardは根拠文が不足する場合に「根拠不足のため回答を保留する」と出力する。,0.667,False,True,False
+Q020,RAG + self-verification,桜Guardは根拠文が不足する場合に何と出力しますか。,True,根拠不足のため回答を保留する,桜Guardは根拠文が不足する場合に「根拠不足のため回答を保留する」と出力する。,D06-S3,桜Guardは根拠文が不足する場合に「根拠不足のため回答を保留する」と出力する。,0.667,False,True,False
+Q020,Evidence-Verified RAG,桜Guardは根拠文が不足する場合に何と出力しますか。,True,根拠不足のため回答を保留する,桜Guardは根拠文が不足する場合に「根拠不足のため回答を保留する」と出力する。,D06-S3,桜Guardは根拠文が不足する場合に「根拠不足のため回答を保留する」と出力する。,0.667,False,True,False
+Q021,Standard BM25-RAG,TokenBudget記録では入力文長と何を保存しますか。,True,検索候補数,TokenBudget記録では，入力文長と検索候補数を保存する。,D07-S1,TokenBudget記録では，入力文長と検索候補数を保存する。,0.533,False,True,False
+Q021,RAG + self-verification,TokenBudget記録では入力文長と何を保存しますか。,True,検索候補数,TokenBudget記録では，入力文長と検索候補数を保存する。,D07-S1,TokenBudget記録では，入力文長と検索候補数を保存する。,0.533,False,True,False
+Q021,Evidence-Verified RAG,TokenBudget記録では入力文長と何を保存しますか。,True,検索候補数,TokenBudget記録では，入力文長と検索候補数を保存する。,D07-S1,TokenBudget記録では，入力文長と検索候補数を保存する。,0.533,False,True,False
+Q022,Standard BM25-RAG,TokenBudget記録の既定の検索候補数は何件ですか。,True,5件,TokenBudget記録の既定の検索候補数は5件である。,D07-S2,TokenBudget記録の既定の検索候補数は5件である。,0.767,False,True,False
+Q022,RAG + self-verification,TokenBudget記録の既定の検索候補数は何件ですか。,True,5件,TokenBudget記録の既定の検索候補数は5件である。,D07-S2,TokenBudget記録の既定の検索候補数は5件である。,0.767,False,True,False
+Q022,Evidence-Verified RAG,TokenBudget記録の既定の検索候補数は何件ですか。,True,5件,TokenBudget記録の既定の検索候補数は5件である。,D07-S2,TokenBudget記録の既定の検索候補数は5件である。,0.767,False,True,False
+Q023,Standard BM25-RAG,光Corpusは何だけで構成されたコーパスですか。,True,合成文書,光Corpusは，合成文書だけで構成された小規模な日本語評価用コーパスである。,D08-S1,光Corpusは，合成文書だけで構成された小規模な日本語評価用コーパスである。,0.667,False,True,False
+Q023,RAG + self-verification,光Corpusは何だけで構成されたコーパスですか。,True,合成文書,光Corpusは，合成文書だけで構成された小規模な日本語評価用コーパスである。,D08-S1,光Corpusは，合成文書だけで構成された小規模な日本語評価用コーパスである。,0.667,False,True,False
+Q023,Evidence-Verified RAG,光Corpusは何だけで構成されたコーパスですか。,True,合成文書,光Corpusは，合成文書だけで構成された小規模な日本語評価用コーパスである。,D08-S1,光Corpusは，合成文書だけで構成された小規模な日本語評価用コーパスである。,0.667,False,True,False
+Q024,Standard BM25-RAG,光Corpusの文書数は何件ですか。,True,8件,光Corpusの文書数は8件である。,D08-S2,光Corpusの文書数は8件である。,0.562,False,True,False
+Q024,RAG + self-verification,光Corpusの文書数は何件ですか。,True,8件,光Corpusの文書数は8件である。,D08-S2,光Corpusの文書数は8件である。,0.562,False,True,False
+Q024,Evidence-Verified RAG,光Corpusの文書数は何件ですか。,True,8件,光Corpusの文書数は8件である。,D08-S2,光Corpusの文書数は8件である。,0.562,False,True,False
+Q025,Standard BM25-RAG,青葉LM-smallの商用ライセンス費はいくらですか。,False,,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,D01-S3,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,0.345,False,False,True
+Q025,RAG + self-verification,青葉LM-smallの商用ライセンス費はいくらですか。,False,,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,D01-S3,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,0.345,False,False,True
+Q025,Evidence-Verified RAG,青葉LM-smallの商用ライセンス費はいくらですか。,False,,根拠不足のため回答を保留する。,D01-S3,青葉LM-smallの学習コーパスには公開ライセンスの日本語文書120万件を用いた。,0.345,True,True,False
+Q026,Standard BM25-RAG,桐RAGの開発者名は誰ですか。,False,,桐RAGの回答保留しきい値は0.65に設定された。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.062,False,False,True
+Q026,RAG + self-verification,桐RAGの開発者名は誰ですか。,False,,根拠不足のため回答を保留する。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.062,True,True,False
+Q026,Evidence-Verified RAG,桐RAGの開発者名は誰ですか。,False,,根拠不足のため回答を保留する。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.062,True,True,False
+Q027,Standard BM25-RAG,蜜柑Benchの英語版の公開日はいつですか。,False,,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.083,False,False,True
+Q027,RAG + self-verification,蜜柑Benchの英語版の公開日はいつですか。,False,,根拠不足のため回答を保留する。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.083,True,True,False
+Q027,Evidence-Verified RAG,蜜柑Benchの英語版の公開日はいつですか。,False,,根拠不足のため回答を保留する。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.083,True,True,False
+Q028,Standard BM25-RAG,雀Evalの評価者謝金はいくらですか。,False,,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,D04-S1,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,0.286,False,False,True
+Q028,RAG + self-verification,雀Evalの評価者謝金はいくらですか。,False,,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,D04-S1,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,0.286,False,False,True
+Q028,Evidence-Verified RAG,雀Evalの評価者謝金はいくらですか。,False,,根拠不足のため回答を保留する。,D04-S1,雀Evalは，二名の評価者が回答と根拠文の対応を確認する手順を想定した評価プロトコルである。,0.286,True,True,False
+Q029,Standard BM25-RAG,LocalLM実験環境で使用したGPU型番は何ですか。,False,,LocalLM実験環境では，外部LLM APIを使用しない。,D05-S1,LocalLM実験環境では，外部LLM APIを使用しない。,0.440,False,False,True
+Q029,RAG + self-verification,LocalLM実験環境で使用したGPU型番は何ですか。,False,,LocalLM実験環境では，外部LLM APIを使用しない。,D05-S1,LocalLM実験環境では，外部LLM APIを使用しない。,0.440,False,False,True
+Q029,Evidence-Verified RAG,LocalLM実験環境で使用したGPU型番は何ですか。,False,,根拠不足のため回答を保留する。,D05-S1,LocalLM実験環境では，外部LLM APIを使用しない。,0.440,True,True,False
+Q030,Standard BM25-RAG,桜Guardの平均実行時間は何秒ですか。,False,,桜Guardは質問語の被覆率が低い場合に回答を保留する。,D06-S2,桜Guardは質問語の被覆率が低い場合に回答を保留する。,0.045,False,False,True
+Q030,RAG + self-verification,桜Guardの平均実行時間は何秒ですか。,False,,根拠不足のため回答を保留する。,D06-S2,桜Guardは質問語の被覆率が低い場合に回答を保留する。,0.045,True,True,False
+Q030,Evidence-Verified RAG,桜Guardの平均実行時間は何秒ですか。,False,,根拠不足のため回答を保留する。,D06-S2,桜Guardは質問語の被覆率が低い場合に回答を保留する。,0.045,True,True,False
+Q031,Standard BM25-RAG,TokenBudget記録の保存先クラウドはどこですか。,False,,TokenBudget記録の既定の検索候補数は5件である。,D07-S2,TokenBudget記録の既定の検索候補数は5件である。,0.143,False,False,True
+Q031,RAG + self-verification,TokenBudget記録の保存先クラウドはどこですか。,False,,根拠不足のため回答を保留する。,D07-S2,TokenBudget記録の既定の検索候補数は5件である。,0.143,True,True,False
+Q031,Evidence-Verified RAG,TokenBudget記録の保存先クラウドはどこですか。,False,,根拠不足のため回答を保留する。,D07-S2,TokenBudget記録の既定の検索候補数は5件である。,0.143,True,True,False
+Q032,Standard BM25-RAG,光Corpusを提供した実在企業はどこですか。,False,,光Corpusの文書数は8件である。,D08-S2,光Corpusの文書数は8件である。,0.040,False,False,True
+Q032,RAG + self-verification,光Corpusを提供した実在企業はどこですか。,False,,根拠不足のため回答を保留する。,D08-S2,光Corpusの文書数は8件である。,0.040,True,True,False
+Q032,Evidence-Verified RAG,光Corpusを提供した実在企業はどこですか。,False,,根拠不足のため回答を保留する。,D08-S2,光Corpusの文書数は8件である。,0.040,True,True,False
+Q033,Standard BM25-RAG,青葉LM-smallはどの音声認識方式に対応しますか。,False,,青葉LM-smallは2025年4月に研究用として公開された。,D01-S2,青葉LM-smallは2025年4月に研究用として公開された。,0.097,False,False,True
+Q033,RAG + self-verification,青葉LM-smallはどの音声認識方式に対応しますか。,False,,根拠不足のため回答を保留する。,D01-S2,青葉LM-smallは2025年4月に研究用として公開された。,0.097,True,True,False
+Q033,Evidence-Verified RAG,青葉LM-smallはどの音声認識方式に対応しますか。,False,,根拠不足のため回答を保留する。,D01-S2,青葉LM-smallは2025年4月に研究用として公開された。,0.097,True,True,False
+Q034,Standard BM25-RAG,桐RAGが利用するベクトルデータベース名は何ですか。,False,,桐RAGの回答保留しきい値は0.65に設定された。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.028,False,False,True
+Q034,RAG + self-verification,桐RAGが利用するベクトルデータベース名は何ですか。,False,,根拠不足のため回答を保留する。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.028,True,True,False
+Q034,Evidence-Verified RAG,桐RAGが利用するベクトルデータベース名は何ですか。,False,,根拠不足のため回答を保留する。,D02-S3,桐RAGの回答保留しきい値は0.65に設定された。,0.028,True,True,False
+Q035,Standard BM25-RAG,蜜柑Benchの医療問題数は何件ですか。,False,,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.095,False,False,True
+Q035,RAG + self-verification,蜜柑Benchの医療問題数は何件ですか。,False,,根拠不足のため回答を保留する。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.095,True,True,False
+Q035,Evidence-Verified RAG,蜜柑Benchの医療問題数は何件ですか。,False,,根拠不足のため回答を保留する。,D03-S3,蜜柑Benchの評価指標は正答率，保留率，未支持主張率である。,0.095,True,True,False
+Q036,Standard BM25-RAG,LocalLM実験環境のAPIキー名は何ですか。,False,,LocalLM実験環境の乱数シードは20260529で固定した。,D05-S3,LocalLM実験環境の乱数シードは20260529で固定した。,0.400,False,False,True
+Q036,RAG + self-verification,LocalLM実験環境のAPIキー名は何ですか。,False,,LocalLM実験環境の乱数シードは20260529で固定した。,D05-S3,LocalLM実験環境の乱数シードは20260529で固定した。,0.400,False,False,True
+Q036,Evidence-Verified RAG,LocalLM実験環境のAPIキー名は何ですか。,False,,根拠不足のため回答を保留する。,D05-S3,LocalLM実験環境の乱数シードは20260529で固定した。,0.400,True,True,False
